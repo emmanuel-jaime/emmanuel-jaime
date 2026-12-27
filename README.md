@@ -7,9 +7,9 @@
 Ingeniería en Inteligencia Artificial — UNSTA  
 Tucumán, Argentina · Disponible para colaborar en remoto
 
-<a href="https://portfolio-swiss-editorial.vercel.app/"><img src="https://img.shields.io/badge/EXPLORAR%20PORTFOLIO-C43B2E?style=for-the-badge&logo=vercel&logoColor=white" alt="Explorar mi nuevo portfolio" /></a>
-<a href="https://www.linkedin.com/in/enrique-emmanuel-jaime/"><img src="https://img.shields.io/badge/LinkedIn-242424?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="mailto:emmanuel.jaime.dev@gmail.com"><img src="https://img.shields.io/badge/Contacto-242424?style=for-the-badge&logo=gmail&logoColor=white" alt="Contacto por email" /></a>
+<a href="https://portfolio-swiss-editorial.vercel.app/"><img src="./profile/portfolio.svg" alt="Explorar mi nuevo portfolio" /></a>
+<a href="https://www.linkedin.com/in/enrique-emmanuel-jaime/"><img src="./profile/linkedin.svg" alt="LinkedIn" /></a>
+<a href="mailto:emmanuel.jaime.dev@gmail.com"><img src="./profile/contacto.svg" alt="Contacto por email" /></a>
 
 **[Portfolio Swiss Editorial — proyectos, experiencia y casos de estudio ↗](https://portfolio-swiss-editorial.vercel.app/)**
 
