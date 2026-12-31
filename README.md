@@ -32,10 +32,14 @@ Actualmente profundizo en ingeniería de sistemas con LLM, orquestación de agen
 | Proyecto | Qué construyo |
 | :--- | :--- |
 | **AgentOS** — I+D | Plataforma experimental para coordinar agentes de desarrollo, organizar tareas, controlar ejecuciones y estudiar mecanismos de recuperación, trazabilidad y validación. En desarrollo y evaluación. |
-| **StockFlow2** — Producto en desarrollo | Sistema de gestión comercial e inventario para PyMEs, orientado a operación local, ventas, trazabilidad y uso en equipos de recursos limitados. En fase de pruebas y mejora. |
+| **[StockFlow2](https://github.com/emmanuel-jaime/stockflow2-showcase)** — Producto en desarrollo | Punto de venta local y sin conexión para un comercio con una caja: ventas, stock, compras y comprobantes. Versión candidata, todavía no aprobada para producción. |
 | **[Nexo Dashboard](https://github.com/emmanuel-jaime/nexo-dashboard)** | Panel público de seguimiento de proyectos, auditorías, hallazgos, regresiones y criterios de aprobación. Su demo es independiente de los datos privados y muestra una selección histórica. |
 | **[Unified Async LLM Client](https://github.com/emmanuel-jaime/AI-Engineering)** | Cliente asíncrono unificado para OpenAI y Anthropic: streaming, contratos Pydantic, reintentos, gestión de errores y pruebas con respuestas simuladas. |
 | **[Technical Entity Pipeline](https://github.com/emmanuel-jaime/technical-entity-pipeline)** | Extracción de entidades técnicas mediante Python, LangChain LCEL y Pydantic, con validación estructurada y reintentos acotados. 21 pruebas locales superadas con respuestas simuladas. |
+
+<p align="center">
+  <a href="https://github.com/emmanuel-jaime/stockflow2-showcase"><img src="./profile/stockflow2-caja.png" width="720" alt="Pantalla de Caja de StockFlow2, con datos inventados" /></a>
+</p>
 
 ### Datos, automatización y productos digitales
 
